@@ -1,0 +1,48 @@
+Assuming unrestricted shared filesystem usage.
+host: LOVEMASHA
+Building DAG of jobs...
+Provided cores: 1 (use --cores to define parallelism)
+Rules claiming more threads will be scaled down.
+Job stats:
+job             count
+------------  -------
+all                 1
+create_heart        1
+total               2
+
+Select jobs to execute...
+Execute 1 jobs...
+[Fri Dec 19 20:18:57 2025]
+localrule create_heart:
+    output: heart_output.txt
+    jobid: 1
+    reason: Missing output files: heart_output.txt
+    resources: tmpdir=C:\Users\alchi\AppData\Local\Temp
+RuleException:
+CalledProcessError in file "C:\Users\alchi\OneDrive\Рабочий стол\heart\Snakefile", line 9:
+Command 'python scripts/draw_heart.py' returned non-zero exit status 1.
+[Fri Dec 19 20:18:57 2025]
+Error in rule create_heart:
+    message: None
+    jobid: 1
+    output: heart_output.txt
+    shell:
+        
+        python scripts/draw_heart.py
+        
+        (command exited with non-zero exit code)
+Shutting down, this might take some time.
+Exiting because a job execution failed. Look below for error messages
+[Fri Dec 19 20:18:57 2025]
+Error in rule create_heart:
+    message: None
+    jobid: 1
+    output: heart_output.txt
+    shell:
+        
+        python scripts/draw_heart.py
+        
+        (command exited with non-zero exit code)
+Complete log(s): C:\Users\alchi\OneDrive\Рабочий стол\heart\.snakemake\log\2025-12-19T201857.471583.snakemake.log
+WorkflowError:
+At least one job did not complete successfully.
