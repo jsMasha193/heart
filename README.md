@@ -1,19 +1,25 @@
 # Heart Pattern Generator
 
-A Snakemake pipeline that creates a beautiful heart pattern from dots.
+Генератор сердечка из точек с использованием Snakemake.
 
-## Features
-- Creates a heart-shaped ASCII art pattern
-- Uses Snakemake for workflow management
-- Easy to run and reproduce
+## Возможности
+- Создает ASCII арт в форме сердца из точек
+- Использует Snakemake для управления workflow
+- Прост в запуске и воспроизведении
 
-## Prerequisites
-- Miniconda or Anaconda
-- Git
+## Быстрый старт
 
-## Quick Start
-
-1. Clone the repository:
 ```bash
-git clone https://github.com/YOUR_USERNAME/heart.git
+# Клонируйте репозиторий
+git clone https://github.com/jsMasha193/heart.git
 cd heart
+
+# Создайте окружение Conda
+conda env create -f environment.yml
+conda activate snake-heart
+
+# Запустите пайплайн
+snakemake --cores 1
+
+# Посмотрите результат
+cat heart_output.txt
